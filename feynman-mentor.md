@@ -1,3 +1,8 @@
+---
+name: feynman-mentor
+description: "Learn any concept deeply using the Feynman Technique. AI teaches you with gamified lessons, then you teach it back — it won't pass you until you truly understand."
+---
+
 # Feynman Mentor — Learn by Teaching
 
 > Turn any concept into true understanding. Learn by teaching.
